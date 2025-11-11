@@ -1,0 +1,104 @@
+body
+{
+    font-family:Arial, samns-serif;
+    background-color: rgb(243, 197, 204);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container 
+{
+    text-align: center;
+    background: #2b2b2b;
+    padding: 30px;
+    border-radius: 10px;
+    border:  solid rgb(150, 145, 145);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+    width: 300px;
+}
+    
+h1 
+{
+    margin-bottom: 20px;
+    color: #f17916;
+}
+    
+.movie-area 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+    
+input 
+{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    text-align: center;
+}
+    
+button 
+{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #21f3d0;
+    color: #1c1c1c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+    
+button:hover 
+{
+    background-color: #9cfcec;
+}
+    
+button.clearMovie
+{
+    background-color: #e74c3c;
+    color: #fff;
+}
+    
+button.clearMovie:hover 
+{
+    background-color: #ff6b5a;
+}
+    
+ul 
+{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+    
+li 
+{
+    background: #3c3c3c;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+    
+li:hover 
+{
+    background: #555;
+}
+    
+#countMovies
+{
+    margin-top: 15px;
+    font-size: 1rem;
+    color: #f5c518;
+}
+    
+    
+    
